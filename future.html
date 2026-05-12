@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future of AI in Morocco - Vision 2030+</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Additional futuristic styles for future page */
+        .future-card {
+            position: relative;
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8) 0%, rgba(45, 50, 80, 0.5) 100%);
+            border: 2px solid transparent;
+            background-clip: padding-box;
+            transition: all 0.4s ease;
+        }
+
+        .future-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            border-radius: 15px;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .future-card:hover::before {
+            opacity: 0.1;
+        }
+
+        .glow-text {
+            text-shadow: 0 0 20px rgba(0, 212, 255, 0.5), 0 0 40px rgba(124, 58, 237, 0.3);
+            animation: glow-pulse 3s ease-in-out infinite;
+        }
+
+        @keyframes glow-pulse {
+            0%, 100% {
+                text-shadow: 0 0 20px rgba(0, 212, 255, 0.5), 0 0 40px rgba(124, 58, 237, 0.3);
+            }
+            50% {
+                text-shadow: 0 0 30px rgba(0, 212, 255, 0.8), 0 0 60px rgba(124, 58, 237, 0.5);
+            }
+        }
+
+        .prediction-box {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.1) 0%, rgba(124, 58, 237, 0.05) 100%);
+            border-left: 4px solid var(--accent-blue);
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .prediction-box:hover {
+            border-left-color: var(--accent-cyan);
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.15) 0%, rgba(124, 58, 237, 0.1) 100%);
+            transform: translateX(10px);
+        }
+
+        .prediction-box h4 {
+            color: var(--accent-cyan);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .prediction-box p {
+            color: var(--text-muted);
+        }
+
+        .vision-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .vision-item {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(26, 58, 82, 0.3);
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            border: 1px solid var(--border-color);
+        }
+
+        .vision-item:hover {
+            background: rgba(26, 58, 82, 0.5);
+            transform: translateY(-5px);
+            border-color: var(--accent-blue);
+        }
+
+        .vision-item-number {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .vision-item-text {
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <div class="logo">AI Morocco</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="#future" class="active">Future</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="future">
+        <div class="hero-content">
+            <h1 class="glow-text">The Future of AI in Morocco</h1>
+            <p>Envisioning a Connected, Intelligent, and Prosperous Nation</p>
+        </div>
+    </section>
+
+    <!-- FUTURE VISION SECTION -->
+    <section id="future-vision">
+        <div class="container">
+            <h2 class="section-title">Vision 2030+</h2>
+            <p class="section-subtitle">Morocco's ambitious roadmap for AI-driven innovation and development</p>
+            
+            <div class="vision-grid">
+                <div class="vision-item">
+                    <div class="vision-item-number">🎯</div>
+                    <h3>AI Excellence Hub</h3>
+                    <p class="vision-item-text">Position Morocco as Africa's leading AI research and innovation center</p>
+                </div>
+
+                <div class="vision-item">
+                    <div class="vision-item-number">👥</div>
+                    <h3>Talent Pipeline</h3>
+                    <p class="vision-item-text">Develop 50,000+ AI experts and tech professionals</p>
+                </div>
+
+                <div class="vision-item">
+                    <div class="vision-item-number">💼</div>
+                    <h3>Business Growth</h3>
+                    <p class="vision-item-text">Create 100,000+ tech jobs across AI and related sectors</p>
+                </div>
+
+                <div class="vision-item">
+                    <div class="vision-item-number">📊</div>
+                    <h3>Economic Impact</h3>
+                    <p class="vision-item-text">Contribute $10B+ to Morocco's GDP through AI innovation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SMART CITIES FUTURE SECTION -->
+    <section id="future-smart-cities">
+        <div class="container">
+            <h2 class="section-title">Smart Cities of Tomorrow</h2>
+            <p class="section-subtitle">Reimagining urban life with intelligent, connected infrastructure</p>
+            
+            <div class="cards-grid">
+                <div class="card future-card">
+                    <span class="card-icon">🤖</span>
+                    <div class="card-content">
+                        <h3>Autonomous Transportation</h3>
+                        <p>Self-driving vehicles and AI-managed public transport systems will revolutionize urban mobility, reducing congestion and emissions in Moroccan cities.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🏘️</span>
+                    <div class="card-content">
+                        <h3>Intelligent Infrastructure</h3>
+                        <p>IoT sensors and AI algorithms will monitor and optimize roads, buildings, utilities, and water systems in real-time across all major cities.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🌐</span>
+                    <div class="card-content">
+                        <h3>Connected Communities</h3>
+                        <p>5G and beyond networks powered by AI will enable seamless connectivity, supporting smart homes, businesses, and government services.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">♻️</span>
+                    <div class="card-content">
+                        <h3>Sustainable Living</h3>
+                        <p>AI-optimized renewable energy systems and waste management will make Moroccan cities leaders in environmental sustainability.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🚨</span>
+                    <div class="card-content">
+                        <h3>Emergency Response</h3>
+                        <p>AI-powered emergency systems will predict disasters, optimize response coordination, and save lives during crises.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🎨</span>
+                    <div class="card-content">
+                        <h3>Cultural Integration</h3>
+                        <p>Smart systems will preserve and celebrate Moroccan heritage while enabling modern urban experiences seamlessly integrated with tradition.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CYBERSECURITY SECTION -->
+    <section id="future-cybersecurity">
+        <div class="container">
+            <h2 class="section-title">Advanced Cybersecurity</h2>
+            <p class="section-subtitle">Protecting Morocco's digital future with cutting-edge security</p>
+            
+            <div class="cards-grid">
+                <div class="card future-card">
+                    <span class="card-icon">🔐</span>
+                    <div class="card-content">
+                        <h3>Quantum-Ready Security</h3>
+                        <p>Morocco will develop quantum-resistant encryption and security protocols to protect against future cyber threats.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🛡️</span>
+                    <div class="card-content">
+                        <h3>AI Defense Systems</h3>
+                        <p>Advanced AI-powered cybersecurity platforms will detect and neutralize threats in milliseconds, protecting critical infrastructure.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🌍</span>
+                    <div class="card-content">
+                        <h3>Global Collaboration</h3>
+                        <p>Morocco will collaborate with international cybersecurity agencies to combat transnational cyber threats and cyber warfare.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🔍</span>
+                    <div class="card-content">
+                        <h3>Threat Intelligence</h3>
+                        <p>Real-time AI threat monitoring and analytics will provide early warnings of attacks and vulnerabilities.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">👮</span>
+                    <div class="card-content">
+                        <h3>Digital Law Enforcement</h3>
+                        <p>AI-assisted law enforcement agencies will investigate cybercrime, combat identity theft, and ensure digital justice.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">📚</span>
+                    <div class="card-content">
+                        <h3>Security Education</h3>
+                        <p>Widespread cybersecurity awareness and training programs will educate citizens about digital safety and protection.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 2rem;">
+                <h3 style="color: var(--accent-blue); margin-bottom: 1rem;">Key Cybersecurity Initiatives</h3>
+                <div class="prediction-box">
+                    <h4>National Cyber Defense Center</h4>
+                    <p>A centralized hub for detecting, analyzing, and responding to cyber threats across all sectors of the Moroccan economy.</p>
+                </div>
+                <div class="prediction-box">
+                    <h4>Zero-Trust Security Architecture</h4>
+                    <p>Implementation of zero-trust security models ensuring that every access request is verified and authenticated in real-time.</p>
+                </div>
+                <div class="prediction-box">
+                    <h4>Biometric & Behavioral AI</h4>
+                    <p>Advanced biometric systems and AI behavioral analysis will provide multi-layered authentication and fraud prevention.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HEALTHCARE INNOVATION SECTION -->
+    <section id="future-healthcare">
+        <div class="container">
+            <h2 class="section-title">Healthcare Revolution</h2>
+            <p class="section-subtitle">AI-driven medical innovation for healthier communities</p>
+            
+            <div class="cards-grid">
+                <div class="card future-card">
+                    <span class="card-icon">🧬</span>
+                    <div class="card-content">
+                        <h3>Genomic Medicine</h3>
+                        <p>AI-powered genetic analysis will enable personalized medicine and preventive treatments tailored to individual genetic profiles.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🤖‍⚕️</span>
+                    <div class="card-content">
+                        <h3>Robotic Surgery</h3>
+                        <p>AI-assisted robotic surgical systems will perform precise operations with minimal invasiveness, available even in remote areas.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">💊</span>
+                    <div class="card-content">
+                        <h3>Smart Drug Discovery</h3>
+                        <p>AI algorithms will accelerate pharmaceutical research, discovering new treatments for diseases prevalent in North Africa.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">📱</span>
+                    <div class="card-content">
+                        <h3>Mobile Health Platforms</h3>
+                        <p>AI-powered mobile apps will provide remote monitoring, health predictions, and personalized wellness recommendations to all Moroccans.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🧠</span>
+                    <div class="card-content">
+                        <h3>Neural Health Monitoring</h3>
+                        <p>Wearable AI devices will continuously monitor neurological health, detecting early signs of neurological disorders and mental health issues.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🌿</span>
+                    <div class="card-content">
+                        <h3>Holistic Wellness</h3>
+                        <p>AI systems will integrate traditional Moroccan medicine with modern AI to provide comprehensive, culturally-aware healthcare.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 2rem;">
+                <h3 style="color: var(--accent-blue); margin-bottom: 1rem;">Healthcare Future Goals</h3>
+                <div class="prediction-box">
+                    <h4>Universal Health Coverage</h4>
+                    <p>AI-optimized healthcare systems will ensure equitable access to quality medical care for all Moroccan citizens regardless of location or income.</p>
+                </div>
+                <div class="prediction-box">
+                    <h4>Disease Elimination</h4>
+                    <p>AI-driven epidemiological models will help eliminate endemic diseases and prevent pandemics in Morocco and the region.</p>
+                </div>
+                <div class="prediction-box">
+                    <h4>Life Expectancy Increase</h4>
+                    <p>Advanced AI preventive care systems are expected to increase life expectancy and quality of life significantly across all demographics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION & INNOVATION SECTION -->
+    <section id="future-education">
+        <div class="container">
+            <h2 class="section-title">Educational Transformation</h2>
+            <p class="section-subtitle">AI-powered learning for every Moroccan student</p>
+            
+            <div class="cards-grid">
+                <div class="card future-card">
+                    <span class="card-icon">🎓</span>
+                    <div class="card-content">
+                        <h3>Adaptive Learning Systems</h3>
+                        <p>AI tutors will provide personalized education to every student, adapting content and pace to individual learning styles and progress.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🌐</span>
+                    <div class="card-content">
+                        <h3>Global Classroom Access</h3>
+                        <p>Virtual reality and AI-powered distance learning will bring world-class education to students in rural and underserved regions.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🚀</span>
+                    <div class="card-content">
+                        <h3>STEM & Innovation Focus</h3>
+                        <p>AI-driven curriculum will emphasize STEM education and foster innovation culture from primary school through university.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🎨</span>
+                    <div class="card-content">
+                        <h3>Creative AI Tools</h3>
+                        <p>Students will use AI tools for creative expression, problem-solving, and developing solutions to real-world challenges.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">💼</span>
+                    <div class="card-content">
+                        <h3>Career Preparation</h3>
+                        <p>AI-powered career counseling will guide students toward fields with highest potential and align education with job market needs.</p>
+                    </div>
+                </div>
+
+                <div class="card future-card">
+                    <span class="card-icon">🏆</span>
+                    <div class="card-content">
+                        <h3>Excellence Recognition</h3>
+                        <p>AI systems will identify and nurture gifted students, providing specialized programs to develop exceptional talent.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 2rem;">
+                <h3 style="color: var(--accent-blue); margin-bottom: 1rem;">Educational Milestones</h3>
+                <div class="prediction-box">
+                    <h4>100% Digital Literacy</h4>
+                    <p>All Moroccan students will achieve digital and AI literacy, ensuring equal opportunity in the technology-driven future economy.</p>
+                </div>
+                <div class="prediction-box">
+                    <h4>Research Leadership</h4>
+                    <p>Moroccan universities will produce groundbreaking AI research recognized globally, advancing human knowledge and solving humanity's challenges.</p>
+                </div>
+                <div class="prediction-box">
+                    <h4>Innovation Culture</h4>
+                    <p>An entrepreneurial mindset will permeate education, encouraging students to become creators and innovators rather than just consumers of technology.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section style="background: linear-gradient(135deg, rgba(26, 58, 82, 0.5) 0%, rgba(50, 60, 100, 0.5) 100%); padding: 4rem 0;">
+        <div class="container" style="text-align: center;">
+            <h2 class="section-title glow-text">Build the Future with Us</h2>
+            <p class="section-subtitle">Morocco's AI revolution needs innovators, developers, researchers, and visionaries</p>
+            <div class="cta-buttons">
+                <a href="index.html" class="btn btn-primary">Explore Present</a>
+                <a href="history.html" class="btn btn-secondary">Learn History</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>🌍 About AI Morocco</h4>
+                <p>Showcasing Morocco's journey in artificial intelligence, innovation, and digital transformation.</p>
+            </div>
+            <div class="footer-section">
+                <h4>📚 Pages</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="#future">Future Outlook</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>🤝 Connect</h4>
+                <ul>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AI in Morocco. All rights reserved. | Exploring the Future Together</p>
+        </div>
+    </footer>
+
+    <!-- SCROLL TO TOP BUTTON -->
+    <button id="scrollToTopBtn" aria-label="Scroll to top">↑</button>
+
+    <!-- SCRIPTS -->
+    <script src="scripts.js"></script>
+</body>
+</html>
